@@ -1,0 +1,11 @@
+{
+  "name": "lantern-row-spot-the-difference",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lantern Row — an original spot-the-difference game drawn entirely with canvas code.",
+  "scripts": {
+    "serve": "node serve.ts",
+    "test": "node test.mjs"
+  }
+}
